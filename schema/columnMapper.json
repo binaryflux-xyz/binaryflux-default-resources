@@ -891,6 +891,15 @@
         "fieldcategory": "config"
     },
     {
+        "database": "EVT_ATT_450",
+        "java": "java.lang.string",
+        "updatedon": 0,
+        "updatedby": "binary-flux",
+        "description": "Identifier of the normalizer used",
+        "reserved": "normalizerid",
+        "fieldcategory": "config"
+    },
+    {
         "database": "EVT_ATT_130",
         "java": "java.lang.string",
         "updatedon": 0,
