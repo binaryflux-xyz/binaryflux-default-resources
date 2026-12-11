@@ -2,7 +2,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Time of the detection",
+        "description": "Date and time when the detection or alert was generated (e.g., 2026-08-28T10:15:30Z).",
         "database": "EVT_ATT_1",
         "reserved": "detectiontime",
         "java": "java.lang.long",
@@ -11,7 +11,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Risk or confidence score assigned to the detection",
+        "description": "Numeric risk or confidence score assigned to the detection or event (e.g., 85, 92.5).",
         "reserved": "score",
         "database": "EVT_ATT_17",
         "java": "java.lang.integer",
@@ -20,7 +20,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "A person or organization that purchases or uses products",
+        "description": "Identifier or name of the customer organization associated with the event or detection (e.g., acme-corp).",
         "reserved": "customer",
         "database": "EVT_ATT_77",
         "java": "java.lang.string",
@@ -29,7 +29,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Tenant identifier in multi-tenant systems",
+        "description": "Identifier or name of the organizational tenant associated with the event, user, device, or resource (e.g., contoso.onmicrosoft.com).",
         "reserved": "tenant",
         "database": "EVT_ATT_92",
         "java": "java.lang.string",
@@ -38,7 +38,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier of the message/log",
+        "description": "Unique identifier assigned to the event or message for tracking and correlation (e.g., MSG-123456789).",
         "reserved": "messageid",
         "database": "EVT_ATT_127",
         "java": "java.lang.string",
@@ -47,7 +47,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Entity involved in the detection",
+        "description": "Primary entity such as a user, host, IP address, or resource involved in the event or detection (e.g., jdoe, WIN-SRV01, 192.168.1.10).",
         "reserved": "entity",
         "database": "EVT_ATT_128",
         "java": "java.lang.string",
@@ -56,7 +56,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of detection",
+        "description": "Name of the detection rule, alert, or activity associated with the record (e.g., Brute Force Login Attempt).",
         "reserved": "name",
         "database": "EVT_ATT_129",
         "java": "java.lang.string",
@@ -65,7 +65,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier for the event stream",
+        "description": "Unique identifier assigned to the data stream or event stream (e.g., stream-12345).",
         "reserved": "streamid",
         "database": "EVT_ATT_130",
         "java": "java.lang.string",
@@ -74,7 +74,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Source service/system providing the data",
+        "description": "Name of the log source, product, or service providing the data stream (e.g., Windows, AWS CloudTrail, Okta).",
         "reserved": "streamprovider",
         "database": "EVT_ATT_131",
         "java": "java.lang.string",
@@ -83,7 +83,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of data source stream",
+        "description": "Name of the data stream, log stream, or event stream associated with the event (e.g., SecurityEvents).",
         "reserved": "streamname",
         "database": "EVT_ATT_132",
         "java": "java.lang.string",
@@ -92,7 +92,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Stream grouping identifier",
+        "description": "Logical group or category to which the event stream belongs (e.g., OS, Network, Security).",
         "reserved": "streamgroup",
         "database": "EVT_ATT_133",
         "java": "java.lang.string",
@@ -101,7 +101,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Type of data stream",
+        "description": "Type or classification of the data stream or ingested logs (e.g., Authentication, Firewall, Endpoint).",
         "reserved": "streamtype",
         "database": "EVT_ATT_134",
         "java": "java.lang.string",
@@ -110,7 +110,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier of the detection/alert",
+        "description": "Unique identifier assigned to the detection or security alert for tracking and correlation (e.g., DET-987654321).",
         "reserved": "detectionid",
         "database": "EVT_ATT_135",
         "java": "java.lang.string",
@@ -119,7 +119,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Additional contextual information for the detection",
+        "description": "Additional contextual metadata or supporting details associated with the detection or event (e.g., correlation_window_300s).",
         "reserved": "context",
         "database": "EVT_ATT_136",
         "java": "java.lang.long",
@@ -128,7 +128,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "MITRE ATT&CK tactic associated with the detection",
+        "description": "MITRE ATT&CK tactic describing the adversary goal associated with the detection (e.g., Credential Access, Lateral Movement).",
         "reserved": "tactic",
         "database": "EVT_ATT_137",
         "java": "java.lang.string",
@@ -137,7 +137,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "MITRE ATT&CK technique associated with the detection",
+        "description": "MITRE ATT&CK technique or sub-technique identifier and name associated with the detection (e.g., T1110 Brute Force, T1059.001 PowerShell).",
         "reserved": "technique",
         "database": "EVT_ATT_138",
         "java": "java.lang.string",
@@ -146,7 +146,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Severity/importance level of the detection or alert",
+        "description": "Criticality or severity level assigned to the detection or alert based on potential impact (e.g., Low, Medium, High, Critical).",
         "reserved": "criticality",
         "database": "EVT_ATT_139",
         "java": "java.lang.string",
@@ -155,7 +155,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Peer entity identifier",
+        "description": "Identifier of the peer entity communicating or interacting with the primary entity (e.g., 10.0.0.25, SRV-APP02).",
         "reserved": "peer",
         "database": "EVT_ATT_142",
         "java": "java.lang.string",
@@ -164,7 +164,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Classification of peer (eg., Internal/external)",
+        "description": "Network or trust classification of the peer entity (e.g., Internal, External, Partner).",
         "reserved": "peerclass",
         "database": "EVT_ATT_143",
         "java": "java.lang.string",
@@ -173,7 +173,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Type of peer entity (eg., client, server)",
+        "description": "Role or type of the peer entity involved in the interaction (e.g., client, server, host, user).",
         "reserved": "peertype",
         "database": "EVT_ATT_144",
         "java": "java.lang.string",
@@ -182,7 +182,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Log collector/agent that captured the event",
+        "description": "Identifier or name of the system or component that collected the event or log data (e.g., collector-01).",
         "reserved": "collector",
         "database": "EVT_ATT_188",
         "java": "java.lang.string",
@@ -191,7 +191,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Groupings of UEBA clusters",
+        "description": "List of behavioral or UEBA peer clusters associated with the entity or detection (e.g., engineering-admins, vpn-users).",
         "reserved": "clusters",
         "database": "EVT_ATT_297",
         "java": "java.util.arraylist",
@@ -200,7 +200,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Tags associated with the detection",
+        "description": "Labels or tags assigned to the event or detection for categorization and filtering (e.g., phishing, lateral-movement, production).",
         "reserved": "tags",
         "database": "EVT_ATT_311",
         "java": "java.util.arraylist",
@@ -209,7 +209,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Indicates fields/events derived from processing/enrichment",
+        "description": "Key-value map of fields or attributes derived from enrichment, correlation, or post-processing (e.g., geoip_country: US, risk_label: elevated).",
         "reserved": "derived",
         "database": "EVT_ATT_314",
         "java": "java.util.linkedhashmap",
@@ -218,7 +218,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Indicates whether event is not linked to other events",
+        "description": "Boolean flag indicating whether the event or detection is standalone and not correlated with other events (e.g., true, false).",
         "reserved": "uncorrelated",
         "database": "EVT_ATT_385",
         "java": "java.lang.boolean",
@@ -227,7 +227,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier for the event",
+        "description": "Unique identifier assigned to the normalized event or record (e.g., evt-01HXYZ123456).",
         "reserved": "id",
         "database": "EVT_ATT_401",
         "java": "java.lang.string",
@@ -236,7 +236,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Timestamp of the event occurrence",
+        "description": "Date and time when the event or activity occurred (e.g., 2026-08-28T10:15:30Z).",
         "reserved": "eventtime",
         "database": "EVT_ATT_402",
         "java": "java.lang.long",
@@ -245,7 +245,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Time when the event was received from the source",
+        "description": "Timestamp indicating when the event was received by the SIEM or log collection system (e.g., 2026-08-28T10:15:30Z).",
         "reserved": "eventreceivedtime",
         "database": "EVT_ATT_403",
         "java": "java.lang.long",
@@ -254,7 +254,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Internal index identifier",
+        "description": "Internal numeric index or sequence identifier assigned to the stored record (e.g., 1000452).",
         "reserved": "idx",
         "database": "idx",
         "java": "java.lang.long",
@@ -263,7 +263,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Timestamp when record was inserted into storage",
+        "description": "Date and time when the event record was indexed or inserted into storage (e.g., 2026-08-28T10:15:35Z).",
         "reserved": "insert_date",
         "database": "insert_date",
         "java": "java.lang.string",
@@ -274,14 +274,14 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "A unique identifier used to reference or trigger automated processes or tasks within a system",
+        "description": "Unique identifier assigned to the automation workflow, playbook, or task associated with the event (e.g., auto-playbook-042).",
         "reserved": "automationid",
         "fieldcategory": "application"
     },
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Duration of the event connection",
+        "description": "Duration of the event, session, or network connection in milliseconds or seconds (e.g., 1540).",
         "database": "EVT_ATT_3",
         "reserved": "event_duration",
         "java": "java.lang.long",
@@ -290,7 +290,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Number of incoming network packets",
+        "description": "Number of network packets received from the destination during the event or connection (e.g., 850).",
         "database": "EVT_ATT_4",
         "reserved": "network_packets_in",
         "java": "java.lang.long",
@@ -299,7 +299,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Number of outgoing network bytes",
+        "description": "Number of bytes sent from the source to the destination during the network communication (e.g., 1048576).",
         "database": "EVT_ATT_5",
         "reserved": "network_bytes_out",
         "java": "java.lang.long",
@@ -308,7 +308,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Number of outgoing network packets",
+        "description": "Number of network packets sent from the source to the destination during the event or connection (e.g., 1200).",
         "database": "EVT_ATT_6",
         "reserved": "network_packets_out",
         "java": "java.lang.long",
@@ -317,7 +317,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique numeric identifier representing a specific network session",
+        "description": "Unique numeric identifier representing a specific network or activity session (e.g., 9876543210).",
         "database": "EVT_ATT_7",
         "reserved": "event_sessionid",
         "java": "java.lang.long",
@@ -326,7 +326,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Number of incoming network bytes",
+        "description": "Number of bytes received by the source from the destination during the network communication (e.g., 524288).",
         "database": "EVT_ATT_8",
         "reserved": "network_bytes_in",
         "java": "java.lang.long",
@@ -335,7 +335,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Severity or importance level of the event (e.g., info, warning, critical)",
+        "description": "Numeric severity or logging level assigned to the event by the source system (e.g., 1, 2, 4, 6).",
         "database": "EVT_ATT_28",
         "reserved": "event_level",
         "java": "java.lang.integer",
@@ -344,7 +344,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Port number of the source",
+        "description": "Port number on the source system used for the network communication (e.g., 49152, 443).",
         "database": "EVT_ATT_29",
         "reserved": "source_port",
         "java": "java.lang.integer",
@@ -353,7 +353,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Port number of the destination",
+        "description": "Port number on the destination system involved in the network communication (e.g., 443, 22, 3389).",
         "database": "EVT_ATT_30",
         "reserved": "destination_port",
         "java": "java.lang.integer",
@@ -362,7 +362,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Destination IP address",
+        "description": "IP address of the destination system involved in the network communication (e.g., 10.0.0.25, 203.0.113.10).",
         "database": "EVT_ATT_78",
         "reserved": "destination_ip",
         "java": "java.lang.string",
@@ -371,7 +371,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Severity level of the event",
+        "description": "Severity level assigned to the event based on its potential impact or significance (e.g., Low, Medium, High, Critical).",
         "database": "EVT_ATT_79",
         "reserved": "event_severity",
         "java": "java.lang.string",
@@ -380,7 +380,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Indicates whether the event triggered a security alert",
+        "description": "Alert or notification generated for a security-related event or condition (e.g., Suspicious Login Detected).",
         "database": "EVT_ATT_80",
         "reserved": "event_alert",
         "java": "java.lang.string",
@@ -389,7 +389,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Describes the outcome or action taken for the event",
+        "description": "Action performed or taken as a result of the event or activity (e.g., Allow, Block, Create, Delete).",
         "database": "EVT_ATT_81",
         "reserved": "event_action",
         "java": "java.lang.string",
@@ -398,7 +398,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Normalized event category",
+        "description": "Normalized classification or type of the event describing the activity category (e.g., Authentication, Network, Process, File).",
         "database": "EVT_ATT_82",
         "reserved": "event_type",
         "java": "java.lang.string",
@@ -407,7 +407,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Category classification of the event",
+        "description": "High-level category used to classify the type of security event or activity (e.g., authentication, network, process, file).",
         "database": "EVT_ATT_83",
         "reserved": "event_category",
         "java": "java.lang.string",
@@ -416,7 +416,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Process executable name",
+        "description": "Name of the process associated with the event or activity (e.g., powershell.exe, cmd.exe, sshd).",
         "database": "EVT_ATT_84",
         "reserved": "process_name",
         "java": "java.lang.string",
@@ -425,7 +425,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Type of login (interactive, network, etc.)",
+        "description": "Type of logon or authentication method used to access a system or resource (e.g., Interactive, Network, Remote Interactive).",
         "database": "EVT_ATT_85",
         "reserved": "logon_type",
         "java": "java.lang.string",
@@ -434,7 +434,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Source IP address",
+        "description": "IP address of the source system that initiated the network communication or activity (e.g., 192.168.1.10, 203.0.113.5).",
         "database": "EVT_ATT_86",
         "reserved": "source_ip",
         "java": "java.lang.string",
@@ -443,7 +443,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the target account",
+        "description": "Name of the user or account associated with the destination system or resource involved in the event (e.g., admin, svc_backup).",
         "database": "EVT_ATT_87",
         "reserved": "destination_account_name",
         "java": "java.lang.string",
@@ -452,7 +452,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "The set of permissions or rights granted to a user or system, defining what actions or resources they are allowed to access or modify",
+        "description": "Privileges or permission levels associated with the user, process, or session at the time of the event (e.g., SeDebugPrivilege, SeBackupPrivilege).",
         "database": "EVT_ATT_88",
         "reserved": "privileges",
         "java": "java.lang.string",
@@ -461,7 +461,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "The name of the account from which an action, request, or event originates, typically identifying the user or system",
+        "description": "Name of the user or account that initiated the event or activity (e.g., jdoe, administrator).",
         "database": "EVT_ATT_89",
         "reserved": "source_account_name",
         "java": "java.lang.string",
@@ -470,7 +470,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Specifies the type or category of an entity in a system, such as a user, device, server",
+        "description": "Type or classification of the primary entity involved in the event or detection (e.g., user, host, ip, application).",
         "database": "EVT_ATT_90",
         "reserved": "entitytype",
         "java": "java.lang.string",
@@ -479,7 +479,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "The domain associated with the destination account, typically indicating the network or environment where the account resides",
+        "description": "Domain or directory namespace associated with the destination user or account (e.g., CORP, example.com).",
         "database": "EVT_ATT_94",
         "reserved": "destination_account_domain",
         "java": "java.lang.string",
@@ -488,7 +488,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the process responsible for the logon attempt (e.g., User32, Advapi)",
+        "description": "Name of the authentication or logon process that initiated or handled the logon attempt (e.g., User32, Advapi, sshd).",
         "database": "EVT_ATT_95",
         "reserved": "source_logon_process",
         "java": "java.lang.string",
@@ -497,7 +497,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the user associated with the event",
+        "description": "Name of the user account associated with the event or activity (e.g., jdoe, administrator).",
         "database": "EVT_ATT_96",
         "reserved": "user_name",
         "java": "java.lang.string",
@@ -506,7 +506,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier for the event",
+        "description": "Unique identifier assigned to the event by the system or log source (e.g., 4624, 4688).",
         "database": "EVT_ATT_97",
         "reserved": "event_id",
         "java": "java.lang.string",
@@ -515,7 +515,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Specifies the type of tunneling protocol used to route traffic",
+        "description": "Type of tunneling or VPN protocol used to encapsulate and route the network traffic (e.g., IPsec, SSL, GRE, WireGuard).",
         "database": "EVT_ATT_98",
         "reserved": "tunnel_type",
         "java": "java.lang.string",
@@ -524,7 +524,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Country of origin for the source",
+        "description": "Country associated with the source IP address or network endpoint (e.g., India, Germany).",
         "database": "EVT_ATT_99",
         "reserved": "source_country",
         "java": "java.lang.string",
@@ -533,7 +533,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Logon session ID of source",
+        "description": "Unique identifier assigned to the logon session on the source system (e.g., 0x3e7, 0x1a2b3c).",
         "database": "EVT_ATT_100",
         "reserved": "source_logon_id",
         "java": "java.lang.string",
@@ -542,7 +542,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Represents the unique identifier of the firewall policy that matched and governed the traffic",
+        "description": "Unique identifier assigned to the security policy or rule associated with the event (e.g., POL-12345).",
         "database": "EVT_ATT_101",
         "reserved": "policy_id",
         "java": "java.lang.string",
@@ -551,7 +551,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Specific subtype of the log",
+        "description": "Defines the specific log category under the main log type (e.g., forward for traffic logs, app-ctrl for application control, local for device events).",
         "database": "EVT_ATT_102",
         "reserved": "log_subtype",
         "java": "java.lang.string",
@@ -560,7 +560,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Additional event information (structured/unstructured payload)",
+        "description": "Detailed information describing the event, including relevant actions, parameters, or context (e.g., User account successfully authenticated using Kerberos).",
         "database": "EVT_ATT_103",
         "reserved": "event_details",
         "java": "java.lang.string",
@@ -569,7 +569,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Captures the full web address or resource path accessed during the event",
+        "description": "Uniform Resource Locator (URL) associated with the web request or network activity (e.g., https://example.com/login).",
         "database": "EVT_ATT_104",
         "reserved": "url",
         "java": "java.lang.string",
@@ -578,7 +578,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Direction of the network traffic (e.g., Inbound or Outbound)",
+        "description": "Direction of the observed network traffic relative to the monitored network or host (e.g., Inbound, Outbound, Internal).",
         "database": "EVT_ATT_108",
         "reserved": "network_direction",
         "java": "java.lang.string",
@@ -587,7 +587,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "It is used to map the hostname for the destination",
+        "description": "Hostname or fully qualified domain name of the destination system involved in the network activity (e.g., api.example.com, DB-SRV01).",
         "database": "EVT_ATT_109",
         "reserved": "destination_hostname",
         "java": "java.lang.string",
@@ -596,7 +596,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Primary category or type of the log",
+        "description": "Type or classification of log data based on the source, format, or nature of the recorded event (e.g., Windows Security, Linux Audit, Firewall).",
         "database": "EVT_ATT_110",
         "reserved": "log_type",
         "java": "java.lang.string",
@@ -605,7 +605,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the source device",
+        "description": "Name or identifier of the device from which the event or network activity originated (e.g., WORKSTATION-01, laptop-23).",
         "database": "EVT_ATT_111",
         "reserved": "source_device_name",
         "java": "java.lang.string",
@@ -614,7 +614,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Total number of network bytes transferred (inbound and outbound)",
+        "description": "Total number of bytes transferred during the network communication, combining inbound and outbound traffic (e.g., 1572864).",
         "database": "EVT_ATT_112",
         "reserved": "network_bytes_transferred",
         "java": "java.lang.string",
@@ -623,7 +623,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of Destination country",
+        "description": "Country associated with the destination IP address or network endpoint (e.g., India, United States).",
         "database": "EVT_ATT_113",
         "reserved": "destination_country",
         "java": "java.lang.string",
@@ -632,7 +632,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of process that initiated the action",
+        "description": "Name of the source process that initiated the activity, request, or network connection (e.g., chrome.exe, curl, powershell.exe).",
         "database": "EVT_ATT_114",
         "reserved": "source_process_name",
         "java": "java.lang.string",
@@ -641,7 +641,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Network protocol used in the communication",
+        "description": "Protocol used for the network communication (e.g., TCP, UDP, ICMP).",
         "database": "EVT_ATT_116",
         "reserved": "network_protocol",
         "java": "java.lang.string",
@@ -650,7 +650,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the application that generated the event",
+        "description": "Name of the application or software service associated with or generating the event (e.g., Microsoft 365, sshd, nginx).",
         "database": "EVT_ATT_122",
         "reserved": "applicationname",
         "java": "java.lang.string",
@@ -659,7 +659,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Full path of the file involved.",
+        "description": "Full filesystem path or location of the file associated with the event or activity (e.g., C:\\Users\\jdoe\\Downloads\\invoice.pdf).",
         "database": "EVT_ATT_123",
         "reserved": "file_path",
         "java": "java.lang.string",
@@ -668,7 +668,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Domain of the source account (e.g., AD domain)",
+        "description": "Domain or directory namespace associated with the source user or account (e.g., CORP, example.com).",
         "database": "EVT_ATT_125",
         "reserved": "source_account_domain",
         "java": "java.lang.string",
@@ -677,7 +677,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Hostname or identifier of the system generating the event",
+        "description": "Hostname or identifier of the system on which the event originated or was recorded (e.g., WIN-SRV01, web-server-01).",
         "database": "EVT_ATT_126",
         "reserved": "host",
         "java": "java.lang.string",
@@ -686,7 +686,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "MAC address of the source network interface.",
+        "description": "Media Access Control (MAC) hardware address of the source network interface (e.g., 00:1A:2B:3C:4D:5E).",
         "database": "EVT_ATT_156",
         "reserved": "source_mac_address",
         "java": "java.lang.string",
@@ -695,7 +695,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Domain to which the host belongs.",
+        "description": "Domain associated with the host or system involved in the event (e.g., example.com, corp.local).",
         "database": "EVT_ATT_159",
         "reserved": "host_domain",
         "java": "java.lang.string",
@@ -704,7 +704,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier of the user associated with the event.",
+        "description": "Unique identifier assigned to a user account within a system or application (e.g., 123456789, user-001).",
         "database": "EVT_ATT_161",
         "reserved": "user_id",
         "java": "java.lang.string",
@@ -713,7 +713,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier of the process",
+        "description": "Unique identifier assigned to a running process by the operating system (e.g., 4528).",
         "database": "EVT_ATT_165",
         "reserved": "process_id",
         "java": "java.lang.string",
@@ -722,7 +722,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Full file path of the executed process.",
+        "description": "Full filesystem path to the executable associated with the process (e.g., C:\\Windows\\System32\\cmd.exe).",
         "database": "EVT_ATT_166",
         "reserved": "process_path",
         "java": "java.lang.string",
@@ -731,7 +731,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Command line arguments specifying what action a process executed",
+        "description": "Complete command and arguments used to execute a process or command (e.g., powershell.exe -ExecutionPolicy Bypass -File script.ps1).",
         "database": "EVT_ATT_167",
         "reserved": "command_line",
         "java": "java.lang.string",
@@ -740,7 +740,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier of the parent process.",
+        "description": "Unique identifier assigned by the operating system to the parent process that spawned the current process (e.g., 1024).",
         "database": "EVT_ATT_169",
         "reserved": "parent_process_id",
         "java": "java.lang.string",
@@ -749,7 +749,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the parent process that spawned the current process",
+        "description": "Name of the process that spawned or launched the process associated with the event (e.g., explorer.exe, cmd.exe, powershell.exe).",
         "database": "EVT_ATT_170",
         "reserved": "parent_process_name",
         "java": "java.lang.string",
@@ -758,7 +758,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Command-line arguments used to launch the parent process.",
+        "description": "Full filesystem path to the executable of the parent process that spawned the current process (e.g., C:\\Windows\\System32\\services.exe).",
         "database": "EVT_ATT_171",
         "reserved": "parent_process_path",
         "java": "java.lang.string",
@@ -767,7 +767,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Command-line arguments used to launch the parent process.",
+        "description": "Complete command and arguments used to execute the parent process that spawned the current process (e.g., cmd.exe /c startup.bat).",
         "database": "EVT_ATT_172",
         "reserved": "parent_command_line",
         "java": "java.lang.string",
@@ -776,7 +776,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Cryptographic hash (SHA256/MD5) of the parent process binary.",
+        "description": "Cryptographic hash of the parent process executable used to identify or verify the binary (e.g., a3f5c8e9d1b2...).",
         "database": "EVT_ATT_173",
         "reserved": "parent_process_hash",
         "java": "java.lang.string",
@@ -785,7 +785,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "File name involved",
+        "description": "Name of the file associated with the event or activity (e.g., invoice.pdf).",
         "database": "EVT_ATT_174",
         "reserved": "file_name",
         "java": "java.lang.string",
@@ -794,7 +794,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "SHA256 or MD5 hash of file",
+        "description": "Cryptographic hash of the file used to identify or verify its contents (e.g., 5d41402abc4b2a76b9719d911017c592).",
         "database": "EVT_ATT_175",
         "reserved": "file_hash",
         "java": "java.lang.string",
@@ -803,7 +803,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Detected or reported file type (e.g., executable, document).",
+        "description": "Type or format of the file associated with the event or activity (e.g., PDF, DOCX, ZIP, EXE).",
         "database": "EVT_ATT_176",
         "reserved": "file_type",
         "java": "java.lang.string",
@@ -812,7 +812,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Current status of the event",
+        "description": "Status or outcome of the event or activity (e.g., Success, Failed, Blocked).",
         "database": "EVT_ATT_182",
         "reserved": "event_status",
         "java": "java.lang.string",
@@ -821,7 +821,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the detection rule or alert triggered.",
+        "description": "Name of the security alert or detection rule triggered by the event (e.g., Suspicious PowerShell Execution).",
         "database": "EVT_ATT_183",
         "reserved": "alert_name",
         "java": "java.lang.string",
@@ -830,7 +830,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Specific numeric code identifying the event category (e.g., traffic, system, or security)",
+        "description": "Unique identifier assigned to the category used to classify the event (e.g., authentication, network).",
         "database": "EVT_ATT_189",
         "reserved": "event_category_id",
         "java": "java.lang.string",
@@ -839,7 +839,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Describes the broader functional or domain category of the event",
+        "description": "Description providing additional context about the category of the event (e.g., User Authentication, Network Activity).",
         "database": "EVT_ATT_190",
         "reserved": "event_category_desc",
         "java": "java.lang.string",
@@ -848,7 +848,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the service or subsystem where the event occurred",
+        "description": "Name of the operating system service, daemon, or subsystem associated with the event (e.g., sshd, WinRM, kube-apiserver).",
         "database": "EVT_ATT_195",
         "reserved": "service_name",
         "java": "java.lang.string",
@@ -857,7 +857,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "The size of the file in bytes at the time the event was recorded.",
+        "description": "Size of the file in bytes associated with the event or activity (e.g., 204800).",
         "database": "EVT_ATT_202",
         "reserved": "file_size",
         "java": "java.lang.long",
@@ -866,7 +866,7 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Domain contacted by the source during the observed activity",
+        "description": "Domain name contacted or resolved by the source as the destination of the activity (e.g., example.com, login.microsoftonline.com).",
         "database": "EVT_ATT_204",
         "reserved": "destination_domain",
         "java": "java.lang.string",
@@ -877,7 +877,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique session or connection ID",
+        "description": "Unique identifier associated with a user, process, or network session (e.g., 0x1A2B3C).",
         "reserved": "session_id",
         "fieldcategory": "application"
     },
@@ -886,7 +886,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Describes the specific log activity or event type generated by the device",
+        "description": "Description or identifier of the specific activity or action represented by the event (e.g., User Login, Process Created, File Accessed).",
         "reserved": "event",
         "fieldcategory": "config"
     },
@@ -895,7 +895,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier of the normalizer used",
+        "description": "Unique identifier of the log normalizer or parser used to parse and structure the event (e.g., norm-win-security-01).",
         "reserved": "normalizerid",
         "fieldcategory": "config"
     },
@@ -904,7 +904,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Mnemonic or specific code for the event",
+        "description": "Numeric or alphanumeric code identifying the specific event type or action (e.g., 4624, 4688).",
         "reserved": "event_code",
         "fieldcategory": "No category"
     },
@@ -913,7 +913,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Captures the email address of the user",
+        "description": "Email address associated with the user involved in the event or activity (e.g., user@example.com).",
         "reserved": "user_email",
         "fieldcategory": "email"
     },
@@ -922,7 +922,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Actual command executed by the process",
+        "description": "Command or instruction executed by the process associated with the event (e.g., whoami, net user administrator).",
         "reserved": "process_command",
         "fieldcategory": "security"
     },
@@ -931,7 +931,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Hash of executable",
+        "description": "Cryptographic hash of the process executable used to identify or verify the file (e.g., a3f5c8...).",
         "reserved": "process_hash",
         "fieldcategory": "endpoint"
     },
@@ -940,7 +940,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Current status of the network connection",
+        "description": "Status of the network connection or communication (e.g., Established, Closed, Reset, Failed).",
         "reserved": "network_status",
         "fieldcategory": "network"
     },
@@ -949,7 +949,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier for Linux audit events used to extract grouped events",
+        "description": "Unique identifier used to track or identify an audit event or audit record (e.g., 123456).",
         "reserved": "audit_id",
         "fieldcategory": "identity"
     },
@@ -958,14 +958,14 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name or identifier of the source workstation",
+        "description": "Name or identifier of the workstation from which the user or activity originated (e.g., WORKSTATION-01).",
         "reserved": "source_workstation",
         "fieldcategory": "device"
     },
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Risk or confidence score assigned to the detection",
+        "description": "Numeric risk or confidence score assigned to the detection or event (e.g., 85, 92.5).",
         "reserved": "score",
         "database": "EVT_ATT_17",
         "java": "java.lang.double",
