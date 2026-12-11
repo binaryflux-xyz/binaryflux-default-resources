@@ -4,7 +4,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Timestamp of the event occurrence",
+        "description": "Date and time when the event or activity occurred (e.g., 2026-08-28T10:15:30Z).",
         "reserved": "timestamp",
         "indexed": false,
         "fieldcategory": "config"
@@ -14,7 +14,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Tenant identifier in multi-tenant systems",
+        "description": "Identifier or name of the organizational tenant associated with the event, user, device, or resource (e.g., contoso.onmicrosoft.com).",
         "reserved": "tenant",
         "indexed": false,
         "fieldcategory": "cloud"
@@ -24,7 +24,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier for the event stream",
+        "description": "Unique identifier assigned to the data stream or event stream (e.g., stream-12345).",
         "reserved": "streamid",
         "indexed": false,
         "fieldcategory": "application"
@@ -34,7 +34,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Group the source belongs to",
+        "description": "Group or category associated with the event, account, resource, or log source (e.g., OS, Network, Security).",
         "reserved": "group",
         "indexed": false,
         "fieldcategory": "identity"
@@ -44,7 +44,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier for the database",
+        "description": "Name of the data stream, log stream, or event stream associated with the event (e.g., SecurityEvents).",
         "reserved": "streamname",
         "indexed": false,
         "fieldcategory": "application"
@@ -54,7 +54,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Source service/system providing the data",
+        "description": "Name of the log source, product, or technology that generated the event (e.g., Windows, Linux, Palo Alto).",
         "reserved": "provider",
         "indexed": true,
         "fieldcategory": "application"
@@ -64,7 +64,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "This field will store type of logs",
+        "description": "Type or classification of the event, activity, or resource (e.g., Authentication, Process, Network).",
         "reserved": "type",
         "indexed": false,
         "fieldcategory": "config"
@@ -74,7 +74,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier for the message/log entry",
+        "description": "Unique identifier assigned to the event or message for tracking and correlation (e.g., MSG-123456789).",
         "reserved": "messageid",
         "indexed": false,
         "fieldcategory": "config"
@@ -84,7 +84,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique session or connection ID",
+        "description": "Unique identifier associated with a user, process, or network session (e.g., 0x1A2B3C).",
         "reserved": "session_id",
         "indexed": false,
         "fieldcategory": "application"
@@ -94,7 +94,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Raw event/log messageRaw event/log message",
+        "description": "Human-readable summary or description of the event or activity (e.g., User authentication succeeded).",
         "reserved": "message",
         "indexed": false,
         "fieldcategory": "config"
@@ -104,7 +104,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Log collector/agent that captured the event",
+        "description": "Identifier or name of the system or component that collected the event or log data (e.g., collector-01).",
         "reserved": "collector",
         "indexed": false,
         "fieldcategory": "device"
@@ -114,7 +114,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Time when the event was received from the source",
+        "description": "Timestamp indicating when the event was received by the SIEM or log collection system (e.g., 2026-08-28T10:15:30Z).",
         "reserved": "eventreceivedtime",
         "indexed": false,
         "fieldcategory": "config"
@@ -124,7 +124,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Source IP address",
+        "description": "IP address of the source system that initiated the network communication or activity (e.g., 192.168.1.10, 203.0.113.5).",
         "reserved": "source_ip",
         "indexed": true,
         "fieldcategory": "identity"
@@ -134,7 +134,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Destination IP Address",
+        "description": "IP address of the destination system involved in the network communication (e.g., 10.0.0.25, 203.0.113.10).",
         "reserved": "destination_ip",
         "indexed": true,
         "fieldcategory": "network"
@@ -144,7 +144,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Port number of the source",
+        "description": "Port number on the source system used for the network communication (e.g., 49152, 443).",
         "reserved": "source_port",
         "indexed": false,
         "fieldcategory": "network"
@@ -154,7 +154,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Port number of the destination",
+        "description": "Port number on the destination system involved in the network communication (e.g., 443, 22, 3389).",
         "reserved": "destination_port",
         "indexed": true,
         "fieldcategory": "network"
@@ -164,17 +164,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier for the event",
-        "reserved": "event_id",
-        "indexed": false,
-        "fieldcategory": "network"
-    },
-    {
-        "database": "EVT_ATT_80",
-        "java": "java.lang.string",
-        "updatedon": 0,
-        "updatedby": "binary-flux",
-        "description": "Unique identifier for the event",
+        "description": "Unique identifier assigned to the event by the system or log source (e.g., 4624, 4688).",
         "reserved": "event_id",
         "indexed": false,
         "fieldcategory": "network"
@@ -184,7 +174,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Primary category or type of the log",
+        "description": "Type or classification of log data based on the source, format, or nature of the recorded event (e.g., Windows Security, Linux Audit, Firewall).",
         "reserved": "log_type",
         "indexed": false,
         "fieldcategory": "network"
@@ -194,7 +184,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Specific subtype of the log",
+        "description": "Defines the specific log category under the main log type (e.g., forward for traffic logs, app-ctrl for application control, local for device events)",
         "reserved": "log_subtype",
         "indexed": false,
         "fieldcategory": "network"
@@ -204,7 +194,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Defines the specific log category under the main log type (e.g., forward for traffic logs, app-ctrl for application control, local for device events)",
+        "description": "Action performed or taken as a result of the event or activity (e.g., Allow, Block, Create, Delete).",
         "reserved": "event_action",
         "indexed": false,
         "fieldcategory": "application"
@@ -214,7 +204,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Country of origin for the source",
+        "description": "Country associated with the source IP address or network endpoint (e.g., India, Germany).",
         "reserved": "source_country",
         "indexed": false,
         "fieldcategory": "network"
@@ -224,7 +214,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Specifies the country associated with the destination IP address",
+        "description": "Country associated with the destination IP address or network endpoint (e.g., India, United States).",
         "reserved": "destination_country",
         "indexed": false,
         "fieldcategory": "network"
@@ -234,7 +224,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Captures the full web address or resource path accessed during the event",
+        "description": "Uniform Resource Locator (URL) associated with the web request or network activity (e.g., https://example.com/login).",
         "reserved": "url",
         "indexed": false,
         "fieldcategory": "web"
@@ -244,7 +234,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Describes the specific log activity or event type generated by the device",
+        "description": "Description or identifier of the specific activity or action represented by the event (e.g., User Login, Process Created, File Accessed).",
         "reserved": "event",
         "indexed": false,
         "fieldcategory": "config"
@@ -254,7 +244,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Mnemonic or specific code for the event",
+        "description": "Numeric or alphanumeric code identifying the specific event type or action (e.g., 4624, 4688).",
         "reserved": "event_code",
         "indexed": false,
         "fieldcategory": "No category"
@@ -264,7 +254,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Additional event information (structured/unstructured payload)",
+        "description": "Detailed information describing the event, including relevant actions, parameters, or context (e.g., User account successfully authenticated using Kerberos).",
         "reserved": "event_details",
         "indexed": false,
         "fieldcategory": "application"
@@ -274,7 +264,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Category classification of the event",
+        "description": "High-level category used to classify the type of security event or activity (e.g., authentication, network, process, file).",
         "reserved": "event_category",
         "indexed": true,
         "fieldcategory": "network"
@@ -284,7 +274,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Severity level of the event",
+        "description": "Severity level assigned to the event based on its potential impact or significance (e.g., Low, Medium, High, Critical).",
         "reserved": "event_severity",
         "indexed": false,
         "fieldcategory": "security"
@@ -294,7 +284,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Current status of the event",
+        "description": "Status or outcome of the event or activity (e.g., Success, Failed, Blocked).",
         "reserved": "event_status",
         "indexed": false,
         "fieldcategory": "security"
@@ -304,7 +294,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Indicates whether the event triggered a security alert",
+        "description": "Alert or notification generated for a security-related event or condition (e.g., Suspicious Login Detected).",
         "reserved": "event_alert",
         "indexed": false,
         "fieldcategory": "application"
@@ -314,7 +304,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Specific numeric code identifying the event category (e.g., traffic, system, or security)",
+        "description": "Unique identifier assigned to the category used to classify the event (e.g., authentication, network).",
         "reserved": "event_category_id",
         "indexed": false,
         "fieldcategory": "network"
@@ -324,7 +314,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Describes the broader functional or domain category of the event",
+        "description": "Description providing additional context about the category of the event (e.g., User Authentication, Network Activity).",
         "reserved": "event_category_desc",
         "indexed": false,
         "fieldcategory": "config"
@@ -344,7 +334,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "More specific event type",
+        "description": "Type of event that describes the specific activity or action recorded (e.g., authentication, process_creation, network_connection).",
         "reserved": "event_subtype",
         "indexed": false,
         "fieldcategory": "network"
@@ -354,7 +344,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the user associated with the event",
+        "description": "Name of the user account associated with the event or activity (e.g., jdoe, administrator).",
         "reserved": "user_name",
         "indexed": true,
         "fieldcategory": "identity"
@@ -364,7 +354,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Unique identifier associated with the user",
+        "description": "Unique identifier assigned to a user account within a system or application (e.g., 123456789, user-001).",
         "reserved": "user_id",
         "indexed": false,
         "fieldcategory": "identity"
@@ -374,7 +364,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Source user performing action",
+        "description": "Name of the user or account that initiated the event or activity (e.g., jdoe, administrator).",
         "reserved": "source_account_name",
         "indexed": false,
         "fieldcategory": "identity"
@@ -384,7 +374,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the target account",
+        "description": "Name of the user or account associated with the destination system or resource involved in the event (e.g., admin, svc_backup).",
         "reserved": "destination_account_name",
         "indexed": true,
         "fieldcategory": "identity"
@@ -394,7 +384,7 @@
         "java": "java.util.arraylist",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "The set of permissions or rights granted to a user or system, defining what actions or resources they are allowed to access or modify",
+        "description": "Privileges or permission levels associated with the user, process, or session at the time of the event (e.g., SeDebugPrivilege, SeBackupPrivilege).",
         "reserved": "privileges",
         "indexed": false,
         "fieldcategory": "security"
@@ -404,7 +394,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Captures the email address of the user",
+        "description": "Email address associated with the user involved in the event or activity (e.g., user@example.com).",
         "reserved": "user_email",
         "indexed": false,
         "fieldcategory": "email"
@@ -414,7 +404,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Hostname or computer name where the event occurred",
+        "description": "Hostname or identifier of the system on which the event originated or was recorded (e.g., WIN-SRV01, web-server-01).",
         "reserved": "host",
         "indexed": true,
         "fieldcategory": "endpoint"
@@ -424,7 +414,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Domain to which the host belongs.",
+        "description": "Domain associated with the host or system involved in the event (e.g., example.com, corp.local).",
         "reserved": "host_domain",
         "indexed": true,
         "fieldcategory": "endpoint"
@@ -434,7 +424,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Actual command executed by the process",
+        "description": "Command or instruction executed by the process associated with the event (e.g., whoami, net user administrator).",
         "reserved": "process_command",
         "indexed": false,
         "fieldcategory": "security"
@@ -444,7 +434,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Command line arguments specifying what action a process executed",
+        "description": "Complete command and arguments used to execute a process or command (e.g., powershell.exe -ExecutionPolicy Bypass -File script.ps1).",
         "reserved": "command_line",
         "indexed": false,
         "fieldcategory": "endpoint"
@@ -454,7 +444,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the parent process that spawned the current process",
+        "description": "Name of the process that spawned or launched the process associated with the event (e.g., explorer.exe, cmd.exe, powershell.exe).",
         "reserved": "parent_process_name",
         "indexed": false,
         "fieldcategory": "endpoint"
@@ -464,7 +454,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Hash of executable",
+        "description": "Cryptographic hash of the process executable used to identify or verify the file (e.g., a3f5c8...).",
         "reserved": "process_hash",
         "indexed": false,
         "fieldcategory": "endpoint"
@@ -474,7 +464,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Full process path",
+        "description": "Full filesystem path to the executable associated with the process (e.g., C:\Windows\System32\cmd.exe).",
         "reserved": "process_path",
         "indexed": false,
         "fieldcategory": "endpoint"
@@ -484,7 +474,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Process executable name",
+        "description": "Name of the process associated with the event or activity (e.g., powershell.exe, cmd.exe, sshd).",
         "reserved": "process_name",
         "indexed": false,
         "fieldcategory": "security"
@@ -494,7 +484,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier of the process",
+        "description": "Unique identifier assigned to a running process by the operating system (e.g., 4528).",
         "reserved": "process_id",
         "indexed": false,
         "fieldcategory": "endpoint"
@@ -514,7 +504,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "The size of the file in bytes at the time the event was recorded.",
+        "description": "Full filesystem path to the executable associated with the process (e.g., C:\Windows\System32\cmd.exe).",
         "reserved": "file_size",
         "indexed": false,
         "fieldcategory": "file"
@@ -524,7 +514,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Actual file format or content type identified for the file.",
+        "description": "Type or format of the file associated with the event or activity (e.g., PDF, DOCX, ZIP, EXE).",
         "reserved": "file_type",
         "indexed": false,
         "fieldcategory": "file"
@@ -534,7 +524,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Extension of the associated file",
+        "description": "Extension indicating the format or type of the file (e.g., .pdf, .exe, .docx).",
         "reserved": "file_extension",
         "indexed": false,
         "fieldcategory": "file"
@@ -544,7 +534,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "SHA256 or MD5 hash of file",
+        "description": "Cryptographic hash of the file used to identify or verify its contents (e.g., 5d41402abc4b2a76b9719d911017c592)",
         "reserved": "file_hash",
         "indexed": false,
         "fieldcategory": "file"
@@ -554,7 +544,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Full file path",
+        "description": "Full filesystem path or location of the file associated with the event or activity (e.g., C:\Users\jdoe\Downloads\invoice.pdf).",
         "reserved": "file_path",
         "indexed": false,
         "fieldcategory": "file"
@@ -564,7 +554,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "File name involved",
+        "description": "Name of the file associated with the event or activity (e.g., invoice.pdf).",
         "reserved": "file_name",
         "indexed": false,
         "fieldcategory": "file"
@@ -574,7 +564,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name of the source device",
+        "description": "Name or identifier of the device from which the event or network activity originated (e.g., WORKSTATION-01, laptop-23).",
         "reserved": "source_device_name",
         "indexed": true,
         "fieldcategory": "device"
@@ -584,7 +574,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Number of incoming network bytes",
+        "description": "Number of bytes received by the source from the destination during the network communication (e.g., 524288).",
         "reserved": "network_bytes_in",
         "indexed": false,
         "fieldcategory": "network"
@@ -594,7 +584,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Number of incoming network packets",
+        "description": "Number of network packets received from the destination during the event or connection (e.g., 850).",
         "reserved": "network_packets_in",
         "indexed": false,
         "fieldcategory": "network"
@@ -614,7 +604,7 @@
         "java": "java.lang.long",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Number of outgoing network packets",
+        "description": "Number of bytes sent from the source to the destination during the network communication (e.g., 1048576).",
         "reserved": "network_packets_out",
         "indexed": false,
         "fieldcategory": "network"
@@ -624,7 +614,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Current status of the network connection",
+        "description": "Status of the network connection or communication (e.g., Established, Closed, Reset, Failed).",
         "reserved": "network_status",
         "indexed": false,
         "fieldcategory": "network"
@@ -634,7 +624,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Type of login (interactive, network, etc.)",
+        "description": "Type of logon or authentication method used to access a system or resource (e.g., Interactive, Network, Remote Interactive).",
         "reserved": "logon_type",
         "indexed": false,
         "fieldcategory": "authentication"
@@ -644,7 +634,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Network protocol used in the communication",
+        "description": "Protocol used for the network communication (e.g., TCP, UDP, ICMP).",
         "reserved": "network_protocol",
         "indexed": false,
         "fieldcategory": "network"
@@ -654,7 +644,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Represents the unique identifier of the firewall policy that matched and governed the traffic",
+        "description": "Unique identifier assigned to the security policy or rule associated with the event (e.g., POL-12345).",
         "reserved": "policy_id",
         "indexed": false,
         "fieldcategory": "application"
@@ -664,7 +654,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Interface or terminal used for executing the command",
+        "description": "Terminal, console, or command-line interface associated with the user session or activity (e.g., /dev/pts/0, tty1).",
         "reserved": "terminal",
         "indexed": false,
         "fieldcategory": "application"
@@ -674,7 +664,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identifier for Linux audit events used to extract grouped events",
+        "description": "Unique identifier used to track or identify an audit event or audit record (e.g., 123456).",
         "reserved": "audit_id",
         "indexed": false,
         "fieldcategory": "identity"
@@ -684,7 +674,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Name or identifier of the source workstation",
+        "description": "Name or identifier of the workstation from which the user or activity originated (e.g., WORKSTATION-01).",
         "reserved": "source_workstation",
         "indexed": false,
         "fieldcategory": "device"
@@ -694,7 +684,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Identification of jumpserver",
+        "description": "Identifier or hostname of the intermediary jump server used to access another system (e.g., JUMP-SRV-01).",
         "reserved": "jumpserver",
         "indexed": false,
         "fieldcategory": "endpoint"
