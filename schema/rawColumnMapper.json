@@ -230,7 +230,7 @@
         "fieldcategory": "web"
     },
     {
-        "database": "EVT_ATT_119",
+        "database": "EVT_ATT_120",
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
@@ -490,16 +490,6 @@
         "fieldcategory": "endpoint"
     },
     {
-        "database": "EVT_ATT_210",
-        "java": "java.lang.string",
-        "updatedon": 0,
-        "updatedby": "binary-flux",
-        "description": "Full path to the executable file",
-        "reserved": "process_path",
-        "indexed": false,
-        "fieldcategory": "endpoint"
-    },
-    {
         "database": "EVT_ATT_127",
         "java": "java.lang.string",
         "updatedon": 0,
@@ -560,7 +550,7 @@
         "fieldcategory": "file"
     },
     {
-        "database": "text_fields",
+        "database": "EVT_ATT_108",
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
