@@ -11,15 +11,6 @@
     {
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Numeric risk or confidence score assigned to the detection or event (e.g., 85, 92.5).",
-        "reserved": "score",
-        "database": "EVT_ATT_17",
-        "java": "java.lang.integer",
-        "fieldcategory": "security"
-    },
-    {
-        "updatedon": 0,
-        "updatedby": "binary-flux",
         "description": "Identifier or name of the customer organization associated with the event or detection (e.g., acme-corp).",
         "reserved": "customer",
         "database": "EVT_ATT_77",
@@ -122,7 +113,7 @@
         "description": "Additional contextual metadata or supporting details associated with the detection or event (e.g., correlation_window_300s).",
         "reserved": "context",
         "database": "EVT_ATT_136",
-        "java": "java.lang.long",
+        "java": "java.lang.string",
         "fieldcategory": "application"
     },
     {
@@ -900,15 +891,6 @@
         "fieldcategory": "config"
     },
     {
-        "database": "EVT_ATT_130",
-        "java": "java.lang.string",
-        "updatedon": 0,
-        "updatedby": "binary-flux",
-        "description": "Numeric or alphanumeric code identifying the specific event type or action (e.g., 4624, 4688).",
-        "reserved": "event_code",
-        "fieldcategory": "No category"
-    },
-    {
         "database": "EVT_ATT_201",
         "java": "java.lang.long",
         "updatedon": 0,
@@ -934,15 +916,6 @@
         "description": "Cryptographic hash of the process executable used to identify or verify the file (e.g., a3f5c8...).",
         "reserved": "process_hash",
         "fieldcategory": "endpoint"
-    },
-    {
-        "database": "EVT_ATT_89",
-        "java": "java.lang.string",
-        "updatedon": 0,
-        "updatedby": "binary-flux",
-        "description": "Status of the network connection or communication (e.g., Established, Closed, Reset, Failed).",
-        "reserved": "network_status",
-        "fieldcategory": "network"
     },
     {
         "database": "EVT_ATT_152",
