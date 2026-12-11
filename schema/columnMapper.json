@@ -882,7 +882,7 @@
         "fieldcategory": "config"
     },
     {
-        "database": "EVT_ATT_450",
+        "database": "EVT_ATT_218",
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
@@ -900,7 +900,7 @@
         "fieldcategory": "email"
     },
     {
-        "database": "EVT_ATT_125",
+        "database": "EVT_ATT_217",
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
