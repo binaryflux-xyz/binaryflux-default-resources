@@ -212,7 +212,7 @@
         "description": "Indicates fields/events derived from processing/enrichment",
         "reserved": "derived",
         "database": "EVT_ATT_314",
-        "java": "java.lang.linkedhashmap",
+        "java": "java.util.linkedhashmap",
         "fieldcategory": "config"
     },
     {
