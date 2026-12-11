@@ -464,7 +464,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Full filesystem path to the executable associated with the process (e.g., C:\Windows\System32\cmd.exe).",
+        "description": "Full filesystem path to the executable associated with the process (e.g., C:\\Windows\\System32\\cmd.exe).",
         "reserved": "process_path",
         "indexed": false,
         "fieldcategory": "endpoint"
@@ -504,7 +504,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Full filesystem path to the executable associated with the process (e.g., C:\Windows\System32\cmd.exe).",
+        "description": "Full filesystem path to the executable associated with the process (e.g., C:\\Windows\\System32\\cmd.exe).",
         "reserved": "file_size",
         "indexed": false,
         "fieldcategory": "file"
@@ -544,7 +544,7 @@
         "java": "java.lang.string",
         "updatedon": 0,
         "updatedby": "binary-flux",
-        "description": "Full filesystem path or location of the file associated with the event or activity (e.g., C:\Users\jdoe\Downloads\invoice.pdf).",
+        "description": "Full filesystem path or location of the file associated with the event or activity (e.g., C:\\Users\\jdoe\\Downloads\\invoice.pdf).",
         "reserved": "file_path",
         "indexed": false,
         "fieldcategory": "file"
